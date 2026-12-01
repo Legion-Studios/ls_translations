@@ -39,31 +39,33 @@
         </Key>
         <Key ID="STR_ls_characters_clone_arcTrooper">
             <English>Clone ARC Trooper</English>
+            <French>Soldat clones CRA</French>
         </Key>
         <Key ID="STR_ls_characters_clone_arcTroopers">
             <English>Clone ARC Troopers</English>
+            <French>Soldats clone CRA</French>
         </Key>
         <Key ID="STR_ls_characters_clone_arc_backpack">
             <English>Clone ARC Backpack</English>
-            <French>Sac à dos clone ARC</French>
+            <French>Sac à dos clone CRA</French>
             <Polish>Plecak klona ARC</Polish>
             <Russian>Рюкзак ARC-клона</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_arc_cadet_vest">
             <English>Clone ARC Cadet Vest</English>
-            <French>Gilet de cadet ARC</French>
+            <French>Gilet de cadet CRA</French>
             <Polish>Kamizelka Klona Kadeta ARC</Polish>
             <Russian>Жилет клона-рекрута ARC</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_arc_helmet">
             <English>Clone ARC Helmet</English>
-            <French>Casque clone ARC</French>
+            <French>Casque clone CRA</French>
             <Polish>Hełm Klona ARC</Polish>
             <Russian>Шлем ARC-клона</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_arc_vest">
             <English>Clone ARC Vest</English>
-            <French>Gilet de clone ARC</French>
+            <French>Gilet de clone CRA</French>
             <Polish>Kamizelka Klona ARC</Polish>
             <Russian>Жилет ARC-клона</Russian>
         </Key>
