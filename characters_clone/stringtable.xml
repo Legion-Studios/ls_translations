@@ -39,11 +39,11 @@
         </Key>
         <Key ID="STR_ls_characters_clone_arcTrooper">
             <English>Clone ARC Trooper</English>
-            <French>Soldat clones CRA</French>
+            <French>Soldat clone CRA</French>
         </Key>
         <Key ID="STR_ls_characters_clone_arcTroopers">
             <English>Clone ARC Troopers</English>
-            <French>Soldats clone CRA</French>
+            <French>Soldats clones CRA</French>
         </Key>
         <Key ID="STR_ls_characters_clone_arc_backpack">
             <English>Clone ARC Backpack</English>
