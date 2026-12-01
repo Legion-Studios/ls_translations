@@ -3,12 +3,15 @@
     <Package name="characters_clone_legions">
         <Key ID="STR_ls_characters_clone_legions_appo">
             <English>Appo</English>
+            <French>Appo</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_bly">
             <English>Commander Bly</English>
+            <French>Commandant Bly</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_boil">
             <English>Boil</English>
+            <French>Boil</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_100th_phase1">
             <English>100th Company (Phase 1)</English>
@@ -22,133 +25,133 @@
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_104th_phase2">
             <English>104th Wolfpack Battalion (Phase 2)</English>
-            <French>104e bataillon "Wolfpack" (Phase 2)</French>
+            <French>104e bataillon "Wolfpack" (phase 2)</French>
             <Polish>104-ty Batalion "Wolfpack" (Faza 2)</Polish>
             <Russian>104ый батальон "Волчья Стая" (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_13th_phase2">
             <English>13th Iron Battalion (Phase 2)</English>
-            <French>13e bataillon "Iron" (Phase 2)</French>
+            <French>13e bataillon "Iron" (phase 2)</French>
             <Polish>13-ty Batalion "Iron" (Faza 2)</Polish>
             <Russian>13ый "Железный" батальон (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_187th_phase2">
             <English>187th Legion (Phase 2)</English>
-            <French>187e Légion (Phase 2)</French>
+            <French>187e Légion (phase 2)</French>
             <Polish>187-my Legion (Faza 2)</Polish>
             <Russian>187ой Легион (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_212th_phase1">
             <English>212th Attack Batallion (Phase 1)</English>
-            <French>212e bataillon d'assaut (Phase 1)</French>
+            <French>212e bataillon d'assaut (phase 1)</French>
             <Polish>212-ty Batalion Szturmowy (Faza 1)</Polish>
             <Russian>212ый ударный батальон (Фаза 1)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_212th_phase2">
             <English>212th Attack Batallion (Phase 2)</English>
-            <French>212e bataillon d'assaut (Phase 2)</French>
+            <French>212e bataillon d'assaut (phase 2)</French>
             <Polish>212-ty Batalion Szturmowy (Faza 2)</Polish>
             <Russian>212ый ударный батальон (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_21st_phase2">
             <English>21st Nova Corps (Phase 2)</English>
-            <French>21e Nova Corps (Phase 2)</French>
+            <French>21e corps Nova (phase 2)</French>
             <Polish>21-szy Korpus (Faza 2)</Polish>
             <Russian>21ый Нова Корпус (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_327th_phase2">
             <English>327th Sky Corps (Phase 2)</English>
-            <French>327e Corps d'armée stellaire (Phase 2)</French>
+            <French>327e corps stellaire (phase 2)</French>
             <Polish>327-my Korpus Gwiezdny (Faza 2)</Polish>
             <Russian>327ой Десантный Корпус (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_332nd_phase2">
             <English>332nd Legion (Phase 2)</English>
-            <French>332e Légion (Phase 2)</French>
+            <French>332e Légion (phase 2)</French>
             <Polish>332-gi Legion (Faza 2)</Polish>
             <Russian>332ой Легион (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_34th_phase2">
             <English>34th Clone Assassins (Phase 2)</English>
-            <French>34e assassins (Phase 2)</French>
+            <French>Assassins clones du 34e (phase 2)</French>
             <Polish>34-ci Zamachowcy (Faza 2)</Polish>
             <Russian>34ый Клонов-Ассасинов (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_38th_phase2">
             <English>38th Armored Division (Phase 2)</English>
-            <French>38e division blindée (Phase 2)</French>
+            <French>38e division blindée (phase 2)</French>
             <Polish>38-ma Dywizja Pancerna (Faza 2)</Polish>
             <Russian>38ая Танковая Дивизия (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_41st_phase2">
             <English>41st Elite Corps (Phase 2)</English>
-            <French>41e corps d'élite (Phase 2)</French>
+            <French>41e corps d'élite (phase 2)</French>
             <Polish>41-szy Korpus Elitarny (Faza 2)</Polish>
             <Russian>41ый Элитный корпус (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_41stgc_phase2">
             <English>41st Green Company (Phase 2)</English>
-            <French>41e compagnie verte (Phase 2)</French>
+            <French>41e compagnie verte (phase 2)</French>
             <Polish>41-sza Kompania "Zielona" (Faza 2)</Polish>
             <Russian>41ая "Зеленая" рота (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_41strb_phase2">
             <English>41st Ranger Battalion (Phase 2)</English>
-            <French>41e bataillon de rangers (Phase 2)</French>
+            <French>41e bataillon de rangers (phase 2)</French>
             <Polish>41-szy Batalion Desantowy (Faza 2)</Polish>
             <Russian>41ый батальон рейнджеров (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_442nd_phase2">
             <English>442nd Siege Battalion (Phase 2)</English>
-            <French>442e bataillon de siège (Phase 2)</French>
+            <French>442e bataillon de siège (phase 2)</French>
             <Polish>442-gi Batalion Oblężniczy (Faza 2)</Polish>
             <Russian>442ой Осадный Батальон (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_501st_phase1">
             <English>501st Legion (Phase 1)</English>
-            <French>501e Légion (Phase 1)</French>
+            <French>501e Légion (phase 1)</French>
             <Polish>501-szy Legion (Faza 1)</Polish>
             <Russian>501ый Легион (Фаза 1)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_501st_phase2">
             <English>501st Legion (Phase 2)</English>
-            <French>501e Légion (Phase 2)</French>
+            <French>501e Légion (phase 2)</French>
             <Polish>501-szy Legion (Faza 2)</Polish>
             <Russian>501ый Легион (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_5th_phase2">
             <English>5th Security Fleet (Phase 2)</English>
-            <French>5e flotte de sécurité (Phase 2)</French>
+            <French>5e flotte de sécurité (phase 2)</French>
             <Polish>5-ta Grupa Ochrony Floty (Faza 2)</Polish>
             <Russian>5ый Оборонный Флот (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_612th_phase2">
             <English>612th Attack Battalion (Phase 2)</English>
-            <French>612e bataillon d'assaut (Phase 2)</French>
+            <French>612e bataillon d'assaut (phase 2)</French>
             <Polish>612-ty Batalion Szturmowy (Faza 2)</Polish>
             <Russian>612ый Ударный Батальон (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_74th_phase2">
             <English>74th Legion (Phase 2)</English>
-            <French>74e Légion (Phase 2)</French>
+            <French>74e Légion (phase 2)</French>
             <Polish>74-ty Legion (Faza 2)</Polish>
             <Russian>74ый Легион (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_91st_phase1">
             <English>91st Recon Corps (Phase 1)</English>
-            <French>91e corps de reconnaissance (Phase 1)</French>
+            <French>91e corps de reconnaissance (phase 1)</French>
             <Polish>91-szy Korpus Zwiadowczy (Faza 1)</Polish>
             <Russian>91ый Развед. Корпус (Фаза 1)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_91st_phase2">
             <English>91st Recon Corps (Phase 2)</English>
-            <French>91e corps de reconnaissance (Phase 2)</French>
+            <French>91e corps de reconnaissance (phase 2)</French>
             <Polish>91-szy Korpus Zwiadowczy (Faza 2)</Polish>
             <Russian>91ый Развед. Корпус (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_9th_phase2">
             <English>9th Assault Corps (Phase 2)</English>
-            <French>9e corps d'assaut (Phase 2)</French>
+            <French>9e corps d'assaut (phase 2)</French>
             <Polish>9-ty Korpus Szturmowy (Faza 2)</Polish>
             <Russian>9ый Штурмовой Корпус (Фаза 2)</Russian>
         </Key>
@@ -166,33 +169,43 @@
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_airborne_AT">
             <English>Clone Airborne Trooper (AT)</English>
+            <French>Soldat clone aéroporté (AC)</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_airborne_DC15A">
             <English>Clone Airborne Trooper</English>
+            <French>Soldat clone aéroporté</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_airborne_DC15S">
             <English>Clone Airborne Trooper (DC-15S)</English>
+            <French>Soldat clone aéroporté (DC-15S)</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_airborne_breacher">
             <English>Clone Airborne Trooper (Breacher)</English>
+            <French>Soldat clone aéroporté (sapeur)</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_airborne_captain">
             <English>Clone Airborne Captain</English>
+            <French>Capitaine clone aéroporté</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_airborne_commander">
             <English>Clone Airborne Commander</English>
+            <French>Commandant clone aéroporté</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_airborne_demo">
             <English>Clone Airborne Demolitions Expert</English>
+            <French>Clone aéroporté expert en démolitions</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_airborne_lieutenant">
             <English>Clone Airborne Lieutenant</English>
+            <French>Lieutenant clone aéroporté</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_airborne_medic">
             <English>Clone Airborne Medic</English>
+            <French>Médic clone aéroporté</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_airborne_sergeant">
             <English>Clone Airborne Sergeant</English>
+            <French>Sergent clone aéroporté</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_aiwhaSquad">
             <English>Aiwha Squad</English>
@@ -220,7 +233,7 @@
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_breacher">
             <English>Clone Trooper (Breacher)</English>
-            <French>Soldat clone (briseur)</French>
+            <French>Soldat clone (sapeur)</French>
             <Polish>Żołnierz Klon (Wyważający)</Polish>
             <Russian>Солдат Клон (Сапер)</Russian>
         </Key>
@@ -238,7 +251,7 @@
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_coruscantGuard_phase2">
             <English>Coruscant Guard (Phase 2)</English>
-            <French>Garde de Coruscant (Phase 2)</French>
+            <French>Garde de Coruscant (phase 2)</French>
             <Polish>Gwardia Coruscant (Faza 2)</Polish>
             <Russian>Корусантская Гвардия (Фаза 2)</Russian>
         </Key>
@@ -256,31 +269,31 @@
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_du_phase2">
             <English>Doom's Unit (Phase 2)</English>
-            <French>Unité "Doom" (Phase 2)</French>
+            <French>Unité "Doom" (phase 2)</French>
             <Polish>Jednostka "Doom" (Faza 2)</Polish>
             <Russian>"Адское" подразделение (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_heavyAA">
             <English>Clone Trooper (Missile AA)</English>
-            <French>Soldat Clone (missile AA)</French>
+            <French>Soldat clone (missile AA)</French>
             <Polish>Żołnierz Klon (Przeciwlotniczy)</Polish>
             <Russian>Солдат-клон (ПЗРК)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_heavyAT">
             <English>Clone Trooper (Missile AT)</English>
-            <French>Soldat Clone (missile AC)</French>
+            <French>Soldat clone (missile AC)</French>
             <Polish>Żołnierz Klon (Ciężki Przeciwpancerny)</Polish>
             <Russian>Солдат-клон (ПТРК)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_hornCompany_phase2">
             <English>Horn Company (Phase 2)</English>
-            <French>Compagnie "Horn" (Phase 2)</French>
+            <French>Compagnie "Horn" (phase 2)</French>
             <Polish>Kompania "Horn" (Faza 2)</Polish>
             <Russian>Рота "Хорн" (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_kCompany_phase2">
             <English>327th K Company (Phase 2)</English>
-            <French>327e Compagnie K (Phase 2)</French>
+            <French>327e Compagnie K (phase 2)</French>
             <Polish>327-ma Kompania K (Faza 2)</Polish>
             <Russian>Рота "Кей" 327го (Фаза 2)</Russian>
         </Key>
@@ -292,7 +305,7 @@
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_medic">
             <English>Clone Medic</English>
-            <French>Médecin clone</French>
+            <French>Médic clone</French>
             <Polish>Klon Medyk</Polish>
             <Russian>Клон Санитар</Russian>
         </Key>
@@ -304,7 +317,7 @@
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_mpSkins">
             <English>Multiplayer Skins</English>
-            <French>Costumes multijoueur</French>
+            <French>Apparences multijoueur</French>
             <Polish>Skórki trybu Wieloosobowego</Polish>
             <Russian>Скины Мультиплеера</Russian>
         </Key>
@@ -322,13 +335,13 @@
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_rancor_phase2">
             <English>RANCOR Battalion (Phase 2)</English>
-            <French>Bataillon "RANCOR" (Phase 2)</French>
+            <French>Bataillon "RANCOR" (phase 2)</French>
             <Polish>Batalion "RANCOR" (Faza 2)</Polish>
             <Russian>Батальон "Ранкор" (Фаза 2)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_clone_rto">
             <English>Clone Trooper (RTO)</English>
-            <French>Soldat clone (RTO)</French>
+            <French>Soldat clone (opérateur radio)</French>
             <Polish>Żołnierz Klon (Radiotelefon)</Polish>
             <Russian>Солдат-клон (Связист)</Russian>
         </Key>
@@ -364,6 +377,7 @@
         </Key>
         <Key ID="STR_ls_characters_clone_legions_cody">
             <English>Commander Cody</English>
+            <French>Commandant Cody</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_commando_aiwhaDikut">
             <English>Clone Commando (Aiwha [Di'kut])</English>
@@ -444,13 +458,13 @@
         </Key>
         <Key ID="STR_ls_characters_clone_legions_commando_hodasalJungle">
             <English>Clone Commando (Hodasal Camo)</English>
-            <French>Commando clone (Camo Hodasal)</French>
+            <French>Commando clone (camouflage Hodasal)</French>
             <Polish>Klon Komandos (Kamuflaż Hodsal)</Polish>
             <Russian>Клон коммандос (Камуфляж "Ходасал")</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_commando_mpGunner">
             <English>Clone Commando (Gunner)</English>
-            <French>Commando clone (artilleur)</French>
+            <French>Commando clone (mitrailleur)</French>
             <Polish>Klon Komandos (Artylerzysta)</Polish>
             <Russian>Клон коммандос (Стрелок-оператор)</Russian>
         </Key>
@@ -462,13 +476,13 @@
         </Key>
         <Key ID="STR_ls_characters_clone_legions_commando_mpRecon">
             <English>Clone Commando (Recon)</English>
-            <French>Commando clone (Reconnaissance)</French>
+            <French>Commando clone (éclaireur)</French>
             <Polish>Klon Komandos (Zwiadowca)</Polish>
             <Russian>Клон коммандос (Разведчик)</Russian>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_commando_mpStealth">
             <English>Clone Commando (Stealth)</English>
-            <French>Commando clone (Furtif)</French>
+            <French>Commando clone (furtif)</French>
             <Polish>Klon Komandos (Maskowany)</Polish>
             <Russian>Клон коммандос (Фортиф)</Russian>
         </Key>
@@ -522,45 +536,59 @@
         </Key>
         <Key ID="STR_ls_characters_clone_legions_denal">
             <English>Denal</English>
+            <French>Denal</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_dogma">
             <English>Dogma</English>
+            <French>Dogma</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_doom">
             <English>Commander Doom</English>
+            <French>Commandant Doom</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_echo">
             <English>Echo</English>
+            <French>Echo</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_fives">
             <English>Fives</English>
+            <French>Fives</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_gree">
             <English>Commander Gree</English>
+            <French>Commandant Gree</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_hardcase">
             <English>Hardcase</English>
+            <French>Hardcase</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_jesse">
             <English>Jesse</English>
+            <French>Jesse</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_kix">
             <English>Kix</English>
+            <French>Kix</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_ponds">
             <English>Commander Ponds</English>
+            <French>Commandant Ponds</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_rex">
             <English>Captain Rex</English>
+            <French>Capitaine Rex</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_tup">
             <English>Tup</English>
+            <French>Tup</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_waxer">
             <English>Waxer</English>
+            <French>Waxer</French>
         </Key>
         <Key ID="STR_ls_characters_clone_legions_wolffe">
             <English>Commander Wolffe</English>
+            <French>Commandant Wolffe</French>
         </Key>
     </Package>
 </Project>
