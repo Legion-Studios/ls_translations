@@ -417,7 +417,7 @@
         </Key>
         <Key ID="STR_ls_common_quickDeployCategory">
             <English>Legion Studios: Core - Quick Deploy</English>
-            <French>Legion Studios: Core - Déploiement rapide </French>
+            <French>Legion Studios: Core - Déploiement rapide</French>
         </Key>
         <Key ID="STR_ls_common_quickDeploy_tooltip">
             <English>Immediately readies the given item for quick placement</English>
