@@ -417,9 +417,11 @@
         </Key>
         <Key ID="STR_ls_common_quickDeployCategory">
             <English>Legion Studios: Core - Quick Deploy</English>
+            <French>Legion Studios: Core - Déploiement rapide </French>
         </Key>
         <Key ID="STR_ls_common_quickDeploy_tooltip">
             <English>Immediately readies the given item for quick placement</English>
+            <French>Prépare immédiatement l'élément donné pour une mise en place rapide.</French>
         </Key>
         <Key ID="STR_ls_common_recievedTreatment">
             <English>You have been fully healed</English>
