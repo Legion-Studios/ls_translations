@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="Legion Studios">
+    <Package name="weapons_rsfk44">
+        <Key ID="STR_ls_weapons_rsfk44_displayName">
+            <English>RSFK-44 (Single Barrel)</English>
+        </Key>
+        <Key ID="STR_ls_weapons_rsfk44_dual_displayName">
+            <English>RSFK-44 (Dual)</English>
+        </Key>
+        <Key ID="STR_ls_weapons_rsfk44_magazine_descriptionShort">
+            <English>Power Cell&lt;br/&gt;Rounds: 8&lt;br/&gt;Used in: RSFK-44</English>
+        </Key>
+        <Key ID="STR_ls_weapons_rsfk44_magazine_displayName">
+            <English>RSFK-44 Power Cell</English>
+        </Key>
+    </Package>
+</Project>
