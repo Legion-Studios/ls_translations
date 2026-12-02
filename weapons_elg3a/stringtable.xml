@@ -3,12 +3,15 @@
     <Package name="weapons_elg3a">
         <Key ID="STR_ls_weapons_elg3a_displayName">
             <English>ELG-3A</English>
+            <French>ELG-3A</French>
         </Key>
         <Key ID="STR_ls_weapons_elg3a_magazine_descriptionShort">
             <English>Caliber: 9x21 mw &lt;br/&gt;Rounds: 10 &lt;br/&gt;Used in: ELG-3A</English>
+            <French>Calibre : 9x21 mW&lt;br/&gt;Charges : 10&lt;br/&gt;Utilisé dans : ELG-3A</French>
         </Key>
         <Key ID="STR_ls_weapons_elg3a_magazine_displayName">
             <English>ELG-3A Energy Cell</English>
+            <French>Cellule énergétique de ELG-3A</French>
         </Key>
     </Package>
 </Project>

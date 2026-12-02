@@ -3,27 +3,35 @@
     <Package name="weapons_verpine">
         <Key ID="STR_ls_weapons_verpine_rifle_descriptionShort">
             <English>Shatter Rifle</English>
+            <French>Fusil à fragmentation</French>
         </Key>
         <Key ID="STR_ls_weapons_verpine_rifle_displayName">
             <English>Verpine Shatter Rifle</English>
+            <French>Fusil à fragmentation Verpine</French>
         </Key>
         <Key ID="STR_ls_weapons_verpine_rifle_magazine_APDS_1rnd_displayName">
             <English>Verpine APDS</English>
+            <French>APDS Verpine</French>
         </Key>
         <Key ID="STR_ls_weapons_verpine_rifle_magazine_APDS_displayName">
             <English>Verpine APDS</English>
+            <French>APDS Verpine</French>
         </Key>
         <Key ID="STR_ls_weapons_verpine_rifle_magazine_apds_displayNameShort">
             <English>APDS</English>
+            <French>APDS</French>
         </Key>
         <Key ID="STR_ls_weapons_verpine_rifle_magazine_displayName">
             <English>Verpine Standard Flechette</English>
+            <French>Fléchette standard Verpine</French>
         </Key>
         <Key ID="STR_ls_weapons_verpine_rifle_magazine_ion_displayName">
             <English>Verpine Ion Flechette</English>
+            <French>Fléchette ionique Verpine</French>
         </Key>
         <Key ID="STR_ls_weapons_verpine_rifle_magazine_ion_displayNameShort">
             <English>Ion</English>
+            <French>Ion</French>
         </Key>
         <Key ID="STR_ls_weapons_verpine_rifle_magazine_standard_displayNameShort">
             <English>Standard</English>
@@ -34,9 +42,11 @@
         </Key>
         <Key ID="STR_ls_weapons_verpine_rifle_optic_sniper_descriptionShort">
             <English>Augmented Verpine Optics&lt;br/&gt;Maginification: 0x-x</English>
+            <French>Optique augmentée Verpine&lt;br/&gt;Grossissement : 0x-x</French>
         </Key>
         <Key ID="STR_ls_weapons_verpine_rifle_optic_sniper_displayName">
             <English>Verpine Scope</English>
+            <French>Lunette Verpine</French>
         </Key>
     </Package>
 </Project>
