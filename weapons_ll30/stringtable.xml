@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="Legion Studios">
+    <Package name="weapons_ll30">
+        <Key ID="STR_ls_weapons_ll30_displayName">
+            <English>LL-30</English>
+        </Key>
+        <Key ID="STR_ls_weapons_ll30_dual_displayName">
+            <English>LL-30 (Dual Wield)</English>
+        </Key>
+        <Key ID="STR_ls_weapons_ll30_dual_magazine_descriptionShort">
+            <English>Caliber: .45 mw&lt;br/&gt;Rounds: 24&lt;br/&gt;Used in: LL-30 (Dual Wield)</English>
+        </Key>
+        <Key ID="STR_ls_weapons_ll30_dual_magazine_displayName">
+            <English>LL-30 Dual Energy Cell</English>
+        </Key>
+        <Key ID="STR_ls_weapons_ll30_magazine_descriptionShort">
+            <English>Caliber: .45 mw&lt;br/&gt;Rounds: 12&lt;br/&gt;Used in: LL-30</English>
+        </Key>
+        <Key ID="STR_ls_weapons_ll30_magazine_displayName">
+            <English>LL-30 Energy Cell</English>
+        </Key>
+    </Package>
+</Project>
