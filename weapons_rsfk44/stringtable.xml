@@ -2,7 +2,7 @@
 <Project name="Legion Studios">
     <Package name="weapons_rsfk44">
         <Key ID="STR_ls_weapons_rsfk44_displayName">
-            <English>RSFK-44 (Single Barrel)</English>
+            <English>RSFK-44</English>
         </Key>
         <Key ID="STR_ls_weapons_rsfk44_dual_displayName">
             <English>RSFK-44 (Dual)</English>
