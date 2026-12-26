@@ -163,6 +163,9 @@
             <Polish>Kaptur</Polish>
             <Russian>Капюшон</Russian>
         </Key>
+        <Key ID="STR_ls_characters_hoodedPoncho">
+            <English>Hooded Poncho</English>
+        </Key>
         <Key ID="STR_ls_characters_invisible_armorLevel0_helmet">
             <English>Invisible Helmet (Armor Level 0)</English>
             <French>Casque invisible (armure niveau 0)</French>
